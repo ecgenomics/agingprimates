@@ -1,0 +1,38 @@
+{
+  "scanned_alignments": 16133,
+  "columns_before_gap_cap": 4231,
+  "universe": 4231,
+  "alignments": 2440,
+  "caas": 1472,
+  "caas_genes": 1134,
+  "complete_panel_columns": 4160,
+  "complete_panel_alignments": 2397,
+  "primary_patterns": {
+    "2": 447,
+    "1": 1025
+  },
+  "min_bh": 6.33232374493076e-05,
+  "max_bh": 0.005740902490136851,
+  "thresholds": {
+    "0.005": {
+      "sites": 1432,
+      "genes": 1107
+    },
+    "0.007": {
+      "sites": 1472,
+      "genes": 1134
+    },
+    "0.01": {
+      "sites": 1472,
+      "genes": 1134
+    },
+    "0.05": {
+      "sites": 1472,
+      "genes": 1134
+    },
+    "0.1": {
+      "sites": 1472,
+      "genes": 1134
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "source": "generated",
+  "model": "ou",
+  "parameters": {
+    "diffusion_variance_rate": 1.0,
+    "root_state": 0.0,
+    "alpha": 0.115202371139131
+  },
+  "replicates": 10000,
+  "seed": 260811,
+  "diffusion_variance_rate": 1.0,
+  "root_state": 0.0,
+  "panel_species_scope": "observed_contrast",
+  "panel_species": [
+    "Alouatta_seniculus",
+    "Aotus_trivirgatus",
+    "Ateles_geoffroyi",
+    "Cercocebus_torquatus",
+    "Eulemur_fulvus",
+    "Eulemur_macaco",
+    "Eulemur_rubriventer",
+    "Lemur_catta",
+    "Macaca_thibetana",
+    "Macaca_tonkeana",
+    "Mico_humeralifer",
+    "Nomascus_concolor",
+    "Trachypithecus_pileatus"
+  ]
+}

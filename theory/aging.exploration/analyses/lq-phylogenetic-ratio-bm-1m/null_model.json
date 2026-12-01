@@ -1,0 +1,12 @@
+{
+  "source": "generated",
+  "model": "bm",
+  "parameters": {
+    "diffusion_variance_rate": 1.0,
+    "root_state": 0.0
+  },
+  "replicates": 1000000,
+  "seed": 260811,
+  "diffusion_variance_rate": 1.0,
+  "root_state": 0.0
+}

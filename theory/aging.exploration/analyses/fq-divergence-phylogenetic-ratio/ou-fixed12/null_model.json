@@ -1,0 +1,13 @@
+{
+  "source": "generated",
+  "model": "ou",
+  "parameters": {
+    "diffusion_variance_rate": 1.0,
+    "root_state": 0.0,
+    "alpha": 0.0455507728294976
+  },
+  "replicates": 10000,
+  "seed": 260811,
+  "diffusion_variance_rate": 1.0,
+  "root_state": 0.0
+}

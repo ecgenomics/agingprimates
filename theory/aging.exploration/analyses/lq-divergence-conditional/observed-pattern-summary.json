@@ -1,0 +1,88 @@
+{
+  "sites": 1114,
+  "patterns": {
+    "1": 635,
+    "2": 479
+  },
+  "both_patterns": 3,
+  "uniform": {
+    "median": 1.0,
+    "minimum": 0.060085836909871244,
+    "best": [
+      "HTR4.Homo_sapiens.filter2.cds.f.tr.phy",
+      352,
+      2,
+      1,
+      466,
+      28,
+      5088,
+      331,
+      0.060085836909871244,
+      0.06523875024562782
+    ],
+    "equal_one": 602,
+    "min_bh": 1.0,
+    "thresholds": {
+      "0.01": {
+        "nominal": 0,
+        "bh": 0
+      },
+      "0.05": {
+        "nominal": 0,
+        "bh": 0
+      },
+      "0.1": {
+        "nominal": 3,
+        "bh": 0
+      },
+      "0.15": {
+        "nominal": 4,
+        "bh": 0
+      },
+      "0.2": {
+        "nominal": 4,
+        "bh": 0
+      }
+    }
+  },
+  "brownian": {
+    "median": 1.0,
+    "minimum": 0.06523875024562782,
+    "best": [
+      "HTR4.Homo_sapiens.filter2.cds.f.tr.phy",
+      352,
+      2,
+      1,
+      466,
+      28,
+      5088,
+      331,
+      0.060085836909871244,
+      0.06523875024562782
+    ],
+    "equal_one": 602,
+    "min_bh": 1.0,
+    "thresholds": {
+      "0.01": {
+        "nominal": 0,
+        "bh": 0
+      },
+      "0.05": {
+        "nominal": 0,
+        "bh": 0
+      },
+      "0.1": {
+        "nominal": 2,
+        "bh": 0
+      },
+      "0.15": {
+        "nominal": 7,
+        "bh": 0
+      },
+      "0.2": {
+        "nominal": 8,
+        "bh": 0
+      }
+    }
+  }
+}

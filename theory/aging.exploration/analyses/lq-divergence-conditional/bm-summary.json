@@ -1,0 +1,42 @@
+{
+  "sites": 4189,
+  "replicates": 10000,
+  "unique_assignments": 1345,
+  "observed_assignments": 1,
+  "observed_caas": 1114,
+  "best": [
+    "HTR4.Homo_sapiens.filter2.cds.f.tr.phy",
+    352,
+    1,
+    5088,
+    331,
+    0.06523875024562782
+  ],
+  "median_conditional_p": 1.0,
+  "min_bh": 1.0,
+  "no_divergent_replicates": 0,
+  "observed_caas_with_all_divergent_replicates_caas": 747,
+  "few_divergent_replicates_at_caas": 0,
+  "thresholds": {
+    "0.01": {
+      "nominal": 0,
+      "bh": 0
+    },
+    "0.05": {
+      "nominal": 0,
+      "bh": 0
+    },
+    "0.1": {
+      "nominal": 2,
+      "bh": 0
+    },
+    "0.15": {
+      "nominal": 4,
+      "bh": 0
+    },
+    "0.2": {
+      "nominal": 5,
+      "bh": 0
+    }
+  }
+}

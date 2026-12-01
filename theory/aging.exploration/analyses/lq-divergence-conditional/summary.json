@@ -1,0 +1,33 @@
+{
+  "sites": 4189,
+  "assignments_per_site": 1716,
+  "observed_caas": 1114,
+  "median_divergent_assignments": 176,
+  "median_conditional_p_caas": 1.0,
+  "minimum_conditional_p_caas": 0.060085836909871244,
+  "median_unconditional_p_caas": 0.10256410256410256,
+  "min_bh": 1.0,
+  "thresholds": {
+    "0.01": {
+      "nominal": 0,
+      "bh": 0
+    },
+    "0.05": {
+      "nominal": 0,
+      "bh": 0
+    },
+    "0.1": {
+      "nominal": 1,
+      "bh": 0
+    },
+    "0.15": {
+      "nominal": 2,
+      "bh": 0
+    },
+    "0.2": {
+      "nominal": 2,
+      "bh": 0
+    }
+  },
+  "expected_caas_conditional": 1728.834791701735
+}

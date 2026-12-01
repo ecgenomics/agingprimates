@@ -1,0 +1,40 @@
+{
+  "genes": {
+    "universe": 11221,
+    "lq": 653,
+    "fq": 531,
+    "shared": 64,
+    "expected": 30.901256572497996,
+    "contingency": [
+      [
+        64,
+        589
+      ],
+      [
+        467,
+        10101
+      ]
+    ],
+    "odds_ratio": 2.3502397632542364,
+    "fisher_pvalue": 1.6466141107643957e-08
+  },
+  "positions": {
+    "universe": 227857,
+    "lq": 555,
+    "fq": 245,
+    "shared": 0,
+    "expected": 0.596755860035022,
+    "contingency": [
+      [
+        0,
+        555
+      ],
+      [
+        245,
+        227057
+      ]
+    ],
+    "odds_ratio": 0.0,
+    "fisher_pvalue": 1.0
+  }
+}

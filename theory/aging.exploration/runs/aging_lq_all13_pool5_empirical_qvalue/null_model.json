@@ -1,0 +1,6 @@
+{
+  "source": "external",
+  "model": "ou",
+  "parameters": {},
+  "input_panel": "aging_lq_20261128_all13_resamples.tsv"
+}

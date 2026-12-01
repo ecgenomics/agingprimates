@@ -1,0 +1,15 @@
+{
+  "pool_min_support": [
+    5,
+    5
+  ],
+  "fg_size": 5,
+  "bg_size": 7,
+  "complete_coverage": false,
+  "patterns": [
+    1,
+    2
+  ],
+  "universe_size": 4231,
+  "replicates": 10000
+}

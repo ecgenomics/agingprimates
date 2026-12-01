@@ -1,0 +1,8 @@
+{
+  "source": "external",
+  "model": "ou",
+  "parameters": {
+    "alpha": 0.115202371139131
+  },
+  "input_panel": "aging_lq_20261128_all13_resamples.tsv"
+}

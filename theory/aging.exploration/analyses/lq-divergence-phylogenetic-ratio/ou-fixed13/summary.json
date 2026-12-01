@@ -1,0 +1,13 @@
+{
+  "phylogenetic_panel": "lq_divergence_ou_verify_resamples.tsv",
+  "replicates": 10000,
+  "uniform_seed": 260811,
+  "uniform_species": 13,
+  "scored": 1114,
+  "universe": 4189,
+  "uniform_zero_hits": 0,
+  "uniform_hits_below_ten": 0,
+  "min_exploratory_bh": 0.007209035833692226,
+  "exploratory_bh05": 1114,
+  "exploratory_bh10": 1114
+}

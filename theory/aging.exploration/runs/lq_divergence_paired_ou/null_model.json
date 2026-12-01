@@ -1,0 +1,16 @@
+{
+  "source": "generated",
+  "model": "ou",
+  "parameters": {
+    "root_state": 0.0,
+    "fitted_mean": 1.0290676258555036,
+    "diffusion_variance_rate": 0.013844589023098926,
+    "fitted_species": 126,
+    "alpha": 0.11520395312096643
+  },
+  "replicates": 10000,
+  "seed": 260811,
+  "diffusion_variance_rate": 0.013844589023098926,
+  "root_state": 0.0,
+  "fit_phenotype": true
+}

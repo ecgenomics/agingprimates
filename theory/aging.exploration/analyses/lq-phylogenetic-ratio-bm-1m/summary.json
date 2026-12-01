@@ -1,0 +1,13 @@
+{
+  "phylogenetic_panel": "bm_resamples.tsv",
+  "replicates": 1000000,
+  "uniform_seed": 260811,
+  "uniform_species": 126,
+  "scored": 1000,
+  "universe": 172752,
+  "uniform_zero_hits": 0,
+  "uniform_hits_below_ten": 0,
+  "min_exploratory_bh": 1.0,
+  "exploratory_bh05": 0,
+  "exploratory_bh10": 0
+}

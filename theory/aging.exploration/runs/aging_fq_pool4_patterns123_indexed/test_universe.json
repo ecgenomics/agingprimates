@@ -1,0 +1,32 @@
+{
+  "method": "BH",
+  "eligible_positions": 269320,
+  "universe_size": 269320,
+  "universe_source": "computed",
+  "scored_positions": {
+    "pvalue_hyp": 27001,
+    "pvalue_perm_BM": 27001
+  },
+  "monte_carlo_adjustment_input": "(hits + 1) / (replicates + 1)",
+  "replicates": 10000,
+  "fg_size": 5,
+  "bg_size": 7,
+  "fdr_threshold": 0.05,
+  "universe_rule": "whole_column_concordance_and_fg_bg_union_support",
+  "patterns": [
+    1,
+    2,
+    3
+  ],
+  "max_gap_fraction": 0.5,
+  "min_observed_per_group": 1,
+  "max_missing_fg_species": 1,
+  "max_missing_bg_species": 3,
+  "alignments_considered": 14715,
+  "alignments_total": 16133,
+  "complete_coverage": false,
+  "pool_min_support": [
+    4,
+    4
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "panel": "bm-panel.tsv",
+  "replicates": 10000,
+  "unique_assignments": 1345,
+  "potentially_caas_columns": 223459,
+  "observed_caas": 1114,
+  "observed_threshold_count": 1088,
+  "min_empirical_q": 1.0,
+  "best_ratio": {
+    "p": 0.001634341579524743,
+    "observed": 792,
+    "mean_null": 15829.515,
+    "ratio": 19.98676136363636
+  },
+  "all_observed": {
+    "p": 0.0020069593233647733,
+    "mean_null": 27061.7183,
+    "ratio": 24.29238626570916,
+    "null_quantiles": [
+      602.9000000000001,
+      17374.0,
+      97457.0
+    ]
+  },
+  "genes_at_max_observed_threshold": {
+    "observed": 968,
+    "mean": 6231.1393,
+    "min": 54,
+    "max": 11898,
+    "quantiles": [
+      523.0,
+      6667.0,
+      11171.0
+    ],
+    "replicates_above_observed": 9137,
+    "distinct_across_replicates": 13118
+  },
+  "calls": {
+    "0.01": 0,
+    "0.05": 0,
+    "0.1": 0,
+    "0.15": 0,
+    "0.2": 0
+  }
+}

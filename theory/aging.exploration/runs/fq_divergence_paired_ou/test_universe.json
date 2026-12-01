@@ -1,0 +1,35 @@
+{
+  "method": "BH",
+  "eligible_positions": 4231,
+  "universe_size": 4231,
+  "universe_source": "computed",
+  "scored_positions": {
+    "pvalue_hyp_phylo": 1472
+  },
+  "monte_carlo_adjustment_input": null,
+  "replicates": 10000,
+  "fg_size": 5,
+  "bg_size": 7,
+  "fdr_threshold": 0.05,
+  "universe_rule": "observed_divergent_pool_support",
+  "patterns": [
+    1,
+    2
+  ],
+  "max_gap_fraction": 0.5,
+  "min_observed_per_group": 1,
+  "max_missing_fg_species": 0,
+  "max_missing_bg_species": 2,
+  "alignments_considered": 10825,
+  "alignments_total": 16133,
+  "complete_coverage": false,
+  "pool_min_support": [
+    5,
+    5
+  ],
+  "phylogenetic_scaling": {
+    "uniform_seed": 260811,
+    "paired_species": true,
+    "ratio": "(phylogenetic_hits + 1) / (uniform_hits + 1)"
+  }
+}

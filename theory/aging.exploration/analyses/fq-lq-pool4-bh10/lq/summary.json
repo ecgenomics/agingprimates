@@ -1,0 +1,11 @@
+{
+  "alignments": 11224,
+  "eligible_genes": 10916,
+  "eligible_positions": 527999,
+  "bh10_sites": 59876,
+  "dense_sites": 2845,
+  "strict_sites_before_clusters": 1000,
+  "strict_sites_after_clusters": 968,
+  "strict_genes_after_clusters": 841,
+  "empirical_bh10_sites": 0
+}

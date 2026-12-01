@@ -1,0 +1,12 @@
+{
+  "alignments": 15606,
+  "eligible_genes": 14861,
+  "eligible_positions": 433131,
+  "discovery_sites": 254615,
+  "bh05_sites": 79428,
+  "dense_sites": 11108,
+  "strict_sites_before_clusters": 821,
+  "strict_sites_after_clusters": 744,
+  "strict_genes_after_clusters": 651,
+  "empirical_bh05_sites": 0
+}
